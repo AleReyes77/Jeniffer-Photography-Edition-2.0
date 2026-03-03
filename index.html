@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeniffer Photography · Morado & Negro</title>
+  
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,800&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navegación fija -->
+  <nav class="navbar">
+    <div class="logo">JENIFFER<span class="logo-accent">📸</span></div>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Inicio</a>
+      <a href="#about" class="nav-link">Sobre mí</a>
+      <a href="#portfolio" class="nav-link">Portafolio</a>
+      <a href="#contact" class="nav-link">Contacto</a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Cinematográfico 3D -->
+  <section class="hero-cinematic" id="home">
+    <div class="cinematic-container">
+      <div class="cinematic-main">
+        <header class="hero-text">
+          <h2 class="subheader">— Jeniffer Photography</h2>
+          <h1>Where we bring imaginative portraits <em>to life.</em></h1>
+          <p>Sumérgete en un universo visual donde la luz y la sombra danzan en morado. Cada imagen cuenta una historia única, capturada con alma y vanguardia.</p>
+          <a href="#portfolio" class="btn">Ver portafolio</a>
+        </header>
+        
+        <img class="hero-img" src="images/banners/hero-1.jpg" alt="hero 1" onerror="this.src='https://images.unsplash.com/photo-1557804506-669a67965ba0?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=600'">
+        
+        <section class="hero-section">
+          <h2>La visión</h2>
+          <p>Crear arte efímero a través del lente. Cada sesión es una experiencia única donde la modelo y el entorno se fusionan en una atmósfera de ensueño.</p>
+        </section>
+        
+        <section class="hero-section">
+          <h2>El estilo</h2>
+          <p>Una estética oscura pero vibrante, dominada por los tonos morados y negros que evocan misterio y elegancia. La posproducción es tan importante como la captura.</p>
+        </section>
+        
+        <div class="callout">
+          <h3>¿Listo para tu sesión?</h3>
+          <p>Contacta y creemos algo mágico juntos.</p>
+        </div>
+        
+        <img class="hero-img" src="images/banners/hero-2.jpg" alt="hero 2" onerror="this.src='https://images.unsplash.com/photo-1542038784456-1ea8e935640e?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=600'">
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Sobre Mí -->
+  <section class="about-section fade-in" id="about">
+    <div class="about-img">
+      <img src="images/portfolio/about.jpg" alt="Jeniffer" onerror="this.src='https://images.unsplash.com/photo-1509631179647-0177331693ae?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=600'">
+    </div>
+    <div class="about-text">
+      <h2>Tras el lente</h2>
+      <p>Soy Jeniffer, fotógrafa obsesionada con el color morado y las atmósferas cinematográficas. Mi trabajo fusiona el retrato conceptual con la moda, siempre buscando ángulos que desafían la realidad.</p>
+      <p>Con más de 8 años de experiencia, he colaborado con marcas internacionales y artistas. Cada sesión es una experiencia inmersiva, donde la dirección de arte y la postproducción crean piezas únicas.</p>
+    </div>
+  </section>
+
+  <!-- Portafolio con Tarjetas Interactivas -->
+  <section class="portfolio-section fade-in" id="portfolio">
+    <div class="section-title">
+      <h2>Trabajos destacados</h2>
+    </div>
+    
+    <div class="card-grid">
+      <div class="card-column column-0">
+        <div class="card card-color-0" data-id="1">
+          <div class="border"></div>
+          <img src="images/portfolio/retrato-1.jpg" alt="Retrato Onírico" onerror="this.src='https://images.unsplash.com/photo-1509631179647-0177331693ae?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=400'">
+          <h1>Retrato Onírico</h1>
+        </div>
+        
+        <div class="card card-color-2" data-id="3">
+          <div class="border"></div>
+          <img src="images/portfolio/fashion-1.jpg" alt="Alta Costura" onerror="this.src='https://images.unsplash.com/photo-1524504388940-b1c1722653e1?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=400'">
+          <h1>Alta Costura</h1>
+        </div>
+      </div>
+      
+      <div class="card-column column-1">
+        <div class="card card-color-1" data-id="2">
+          <div class="border"></div>
+          <img src="images/portfolio/naturaleza-1.jpg" alt="Naturaleza Muerta" onerror="this.src='https://images.unsplash.com/photo-1516483638261-f4dbaf036963?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=400'">
+          <h1>Naturaleza Muerta</h1>
+        </div>
+        
+        <div class="card card-color-3" data-id="4">
+          <div class="border"></div>
+          <img src="images/portfolio/editorial-1.jpg" alt="Editorial Oscura" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=400'">
+          <h1>Editorial Oscura</h1>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto Compacto -->
+  <section class="contact-section fade-in" id="contact">
+    <div class="section-title">
+      <h2>Contacto</h2>
+    </div>
+    
+    <form class="contact-form compact" id="contactForm">
+      <div class="input-group">
+        <input type="text" id="name" name="name" required>
+        <label for="name">Nombre</label>
+      </div>
+      
+      <div class="input-group">
+        <input type="email" id="email" name="email" required>
+        <label for="email">Email</label>
+      </div>
+      
+      <div class="input-group">
+        <textarea id="message" name="message" rows="3" required></textarea>
+        <label for="message">Mensaje</label>
+      </div>
+      
+      <button type="submit" class="btn small">Enviar ✦</button>
+    </form>
+  </section>
+
+  <!-- Footer Responsive -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>© 2025 Jeniffer Photography · Todos los derechos reservados</p>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="LinkedIn">🔗</a>
+        <a href="#" aria-label="Behance">🎨</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Elementos para el efecto de tarjetas (overlay) -->
+  <div id="cover" class="cover"></div>
+  
+  <div id="open-content" class="open-content">
+    <a href="#" id="close-content" class="close-content">
+      <span class="x-1"></span>
+      <span class="x-2"></span>
+    </a>
+    <img id="open-content-image" src="" alt="open content">
+    <div class="text" id="open-content-text"></div>
+  </div>
+
+  <!-- Scripts -->
+   <script src="js/main.js" defer></script>
+</body>
+</html>

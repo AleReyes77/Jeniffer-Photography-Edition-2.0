@@ -1,0 +1,365 @@
+/* ===== TABLETS (max-width: 1024px) ===== */
+@media screen and (max-width: 1024px) {
+  .cinematic-main {
+    max-width: 800px;
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+  
+  .hero-text p {
+    font-size: 1.1rem;
+  }
+  
+  .about-section {
+    gap: 3rem;
+    padding: 4rem 5%;
+  }
+}
+
+/* ===== TABLETS PEQUEÑAS Y MÓVILES GRANDES (max-width: 800px) ===== */
+@media screen and (max-width: 800px) {
+  /* Navegación */
+  .nav-links {
+    position: fixed;
+    top: 80px;
+    right: -100%;
+    flex-direction: column;
+    background: rgba(20, 20, 31, 0.95);
+    backdrop-filter: blur(12px);
+    width: 280px;
+    padding: 2.5rem;
+    border-radius: 20px 0 0 20px;
+    border-left: 2px solid var(--electric-purple);
+    transition: right 0.5s cubic-bezier(0.77, 0.2, 0.05, 1);
+    gap: 2rem;
+    box-shadow: -5px 0 30px rgba(0, 0, 0, 0.5);
+  }
+  
+  .nav-links.active {
+    right: 0;
+  }
+  
+  .nav-link {
+    font-size: 1.3rem;
+  }
+  
+  .hamburger {
+    display: flex;
+    z-index: 1000;
+  }
+  
+  .hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+  }
+  
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+  }
+  
+  /* Hero */
+  .cinematic-main {
+    grid-template-columns: 1fr;
+    max-width: 90%;
+    margin: 15vh auto;
+    padding: 1.5rem;
+  }
+  
+  .cinematic-main section {
+    grid-column: 1 / -1;
+  }
+  
+  .hero-text p {
+    font-size: 1rem;
+    padding-left: 1.5rem;
+  }
+  
+  /* About */
+  .about-section {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 2rem;
+  }
+  
+  .about-img {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  
+  h2::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .about-img::before {
+    display: none;
+  }
+  
+  /* Portfolio */
+  .card-column {
+    width: 100%;
+    padding: 0 5%;
+  }
+  
+  .column-1 {
+    padding-top: 0;
+  }
+  
+  .card {
+    margin-bottom: 40px;
+    max-width: 340px;
+  }
+}
+
+/* ===== MÓVILES (max-width: 600px) ===== */
+@media screen and (max-width: 600px) {
+  h1 {
+    font-size: clamp(2.5rem, 10vw, 4rem);
+  }
+  
+  h2 {
+    font-size: clamp(2rem, 7vw, 3rem);
+  }
+  
+  .subheader {
+    font-size: 1.2rem;
+  }
+  
+  .hero-text p {
+    font-size: 0.95rem;
+    padding-left: 1rem;
+    margin: 1.5rem 0;
+  }
+  
+  .btn {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+  }
+  
+  .cinematic-main {
+    margin: 10vh auto;
+    padding: 1.2rem;
+  }
+  
+  .hero-img {
+    border-radius: 20px;
+  }
+  
+  .card h1 {
+    font-size: 1.5rem;
+    padding: 150px 15px 30px 15px;
+  }
+  
+  .open-content img {
+    width: 90%;
+    margin-top: 8vh;
+  }
+  
+  .open-content .text {
+    margin: -8% 3% 5% 3%;
+    padding: 12% 5% 8% 5%;
+  }
+  
+  .open-content .text h1 {
+    font-size: 2rem;
+  }
+  
+  .close-content {
+    width: 40px;
+    height: 40px;
+    top: 20px;
+    right: 20px;
+  }
+  
+  .close-content span {
+    width: 25px;
+    top: 18px;
+    left: 8px;
+  }
+  
+  .contact-section {
+    padding: 3rem 5%;
+  }
+  
+  .contact-form.compact .input-group input,
+  .contact-form.compact .input-group textarea {
+    padding: 0.8rem 1.2rem;
+    font-size: 0.95rem;
+  }
+  
+  .contact-form.compact .input-group label {
+    left: 1.2rem;
+    top: 0.8rem;
+    font-size: 0.95rem;
+  }
+  
+  .btn.small {
+    padding: 0.7rem 1.8rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* ===== MÓVILES PEQUEÑOS (max-width: 500px) ===== */
+@media screen and (max-width: 500px) {
+  .navbar {
+    padding: 1rem 5%;
+  }
+  
+  .logo {
+    font-size: 1.5rem;
+  }
+  
+  .logo-accent {
+    font-size: 1.5rem;
+  }
+  
+  .nav-links {
+    width: 250px;
+    padding: 2rem;
+  }
+  
+  .nav-link {
+    font-size: 1.2rem;
+  }
+  
+  .hero-cinematic {
+    padding: 60px 0;
+  }
+  
+  .cinematic-main {
+    gap: 1.2rem;
+  }
+  
+  .callout {
+    padding: 1.5rem;
+  }
+  
+  .callout h3 {
+    font-size: 1.3rem;
+  }
+  
+  .about-section {
+    padding: 3rem 5%;
+  }
+  
+  .about-text p {
+    font-size: 0.95rem;
+  }
+  
+  .portfolio-section {
+    padding: 3rem 5%;
+  }
+  
+  .section-title {
+    margin-bottom: 2rem;
+  }
+  
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .social-links {
+    gap: 1.5rem;
+  }
+  
+  .social-links a {
+    font-size: 1.6rem;
+  }
+  
+  .footer p {
+    font-size: 0.9rem;
+  }
+}
+
+/* ===== PANTALLAS MUY PEQUEÑAS (max-width: 360px) ===== */
+@media screen and (max-width: 360px) {
+  .logo {
+    font-size: 1.3rem;
+  }
+  
+  .logo-accent {
+    font-size: 1.3rem;
+  }
+  
+  .hamburger span {
+    width: 30px;
+    height: 2.5px;
+  }
+  
+  .hero-text h1 {
+    font-size: clamp(2rem, 8vw, 2.5rem);
+  }
+  
+  .card h1 {
+    font-size: 1.3rem;
+    padding: 120px 12px 25px 12px;
+  }
+  
+  .card {
+    max-width: 280px;
+  }
+  
+  .card > img {
+    width: 88%;
+  }
+  
+  .btn.small {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.9rem;
+  }
+  
+  .social-links {
+    gap: 1.2rem;
+  }
+  
+  .social-links a {
+    font-size: 1.4rem;
+  }
+}
+
+/* ===== ALTURAS PEQUEÑAS (max-height: 700px) ===== */
+@media screen and (max-height: 700px) {
+  .hero-cinematic {
+    min-height: auto;
+    padding: 100px 0;
+  }
+  
+  .cinematic-main {
+    margin: 5vh auto;
+  }
+  
+  .open-content img {
+    margin-top: 5vh;
+  }
+}
+
+/* ===== ORIENTACIÓN HORIZONTAL EN MÓVILES ===== */
+@media screen and (max-width: 900px) and (orientation: landscape) {
+  .hero-cinematic {
+    min-height: auto;
+    padding: 100px 0;
+  }
+  
+  .cinematic-main {
+    margin: 5vh auto;
+  }
+  
+  .card h1 {
+    padding: 140px 15px 30px 15px;
+  }
+  
+  .open-content img {
+    width: 70%;
+    margin-top: 5vh;
+  }
+  
+  .open-content .text {
+    margin: -3% 5% 5% 5%;
+    padding: 6% 5% 4% 5%;
+  }
+}
