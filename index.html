@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <!-- El navegador solo ejecuta el código de este sitio: un script inyectado no corre. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://images.unsplash.com; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jeniffer Photography · Morado & Negro</title>
   
@@ -42,7 +44,7 @@
           <a href="#portfolio" class="btn">Ver portafolio</a>
         </header>
         
-        <img class="hero-img" src="images/banners/hero-1.jpg" alt="hero 1" onerror="this.src='https://images.unsplash.com/photo-1557804506-669a67965ba0?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=600'">
+        <img class="hero-img" src="images/banners/hero-1.jpg" alt="hero 1" data-respaldo="https://images.unsplash.com/photo-1557804506-669a67965ba0?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=600">
         
         <section class="hero-section">
           <h2>La visión</h2>
@@ -59,7 +61,7 @@
           <p>Contacta y creemos algo mágico juntos.</p>
         </div>
         
-        <img class="hero-img" src="images/banners/hero-2.jpg" alt="hero 2" onerror="this.src='https://images.unsplash.com/photo-1542038784456-1ea8e935640e?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=600'">
+        <img class="hero-img" src="images/banners/hero-2.jpg" alt="hero 2" data-respaldo="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=600">
       </div>
     </div>
   </section>
@@ -67,7 +69,7 @@
   <!-- Sección Sobre Mí -->
   <section class="about-section fade-in" id="about">
     <div class="about-img">
-      <img src="images/portfolio/about.jpg" alt="Jeniffer" onerror="this.src='https://images.unsplash.com/photo-1509631179647-0177331693ae?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=600'">
+      <img src="images/portfolio/about.jpg" alt="Jeniffer" data-respaldo="https://images.unsplash.com/photo-1509631179647-0177331693ae?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=600">
     </div>
     <div class="about-text">
       <h2>Tras el lente</h2>
@@ -86,13 +88,13 @@
       <div class="card-column column-0">
         <div class="card card-color-0" data-id="1">
           <div class="border"></div>
-          <img src="images/portfolio/retrato-1.jpg" alt="Retrato Onírico" onerror="this.src='https://images.unsplash.com/photo-1509631179647-0177331693ae?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=400'">
+          <img src="images/portfolio/retrato-1.jpg" alt="Retrato Onírico" data-respaldo="https://images.unsplash.com/photo-1509631179647-0177331693ae?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=400">
           <h1>Retrato Onírico</h1>
         </div>
         
         <div class="card card-color-2" data-id="3">
           <div class="border"></div>
-          <img src="images/portfolio/fashion-1.jpg" alt="Alta Costura" onerror="this.src='https://images.unsplash.com/photo-1524504388940-b1c1722653e1?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=400'">
+          <img src="images/portfolio/fashion-1.jpg" alt="Alta Costura" data-respaldo="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=400">
           <h1>Alta Costura</h1>
         </div>
       </div>
@@ -100,13 +102,13 @@
       <div class="card-column column-1">
         <div class="card card-color-1" data-id="2">
           <div class="border"></div>
-          <img src="images/portfolio/naturaleza-1.jpg" alt="Naturaleza Muerta" onerror="this.src='https://images.unsplash.com/photo-1516483638261-f4dbaf036963?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=400'">
+          <img src="images/portfolio/naturaleza-1.jpg" alt="Naturaleza Muerta" data-respaldo="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=400">
           <h1>Naturaleza Muerta</h1>
         </div>
         
         <div class="card card-color-3" data-id="4">
           <div class="border"></div>
-          <img src="images/portfolio/editorial-1.jpg" alt="Editorial Oscura" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=400'">
+          <img src="images/portfolio/editorial-1.jpg" alt="Editorial Oscura" data-respaldo="https://images.unsplash.com/photo-1534528741775-53994a69daeb?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=80&w=400">
           <h1>Editorial Oscura</h1>
         </div>
       </div>
