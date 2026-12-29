@@ -6,12 +6,23 @@
     document.addEventListener('DOMContentLoaded', init);
     
     function init() {
+        initImageFallbacks();
         initNavigation();
         initActiveNavOnScroll();
         initHeroScroll();
         initFadeInObserver();
         initCards();
         initForm();
+    }
+    
+    // ===== IMÁGENES DE RESPALDO =====
+    // Antes era un onerror en cada etiqueta; así la política de seguridad puede prohibir código en línea.
+    function initImageFallbacks() {
+        document.querySelectorAll('img[data-respaldo]').forEach(img => {
+            const usarRespaldo = () => { img.src = img.dataset.respaldo; };
+            if (img.complete && img.naturalWidth === 0) usarRespaldo();
+            else img.addEventListener('error', usarRespaldo, { once: true });
+        });
     }
     
     // ===== NAVEGACIÓN HAMBURGUESA =====
@@ -188,7 +199,10 @@
             const title = card.querySelector('h1')?.textContent || 'Jeniffer Photography';
             const description = descriptions[cardId] || descriptions[1];
             
-            openContentText.innerHTML = `<h1>${title}</h1>${description}`;
+            openContentText.innerHTML = description; // textos fijos de este archivo
+            const heading = document.createElement('h1');
+            heading.textContent = title;
+            openContentText.prepend(heading);
             openContentImage.src = card.querySelector('img')?.src || '';
             
             setTimeout(() => {
